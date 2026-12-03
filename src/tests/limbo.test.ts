@@ -5,7 +5,7 @@ import {
   estimateWinProbability,
   calculatePotentialPayout,
   calculateNetProfit
-} from "../src/limbo.js";
+} from "../limbo.js";
 
 test("probabilité théorique à 2x", () => {
   assert.equal(estimateWinProbability(2), 49.5);
